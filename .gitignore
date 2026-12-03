@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local ChromaDB vector databases
+chroma_db/
+chroma_eval_db/
+
+# Uploaded or generated PDFs (keep .gitkeep tracked)
+data/*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.streamlit/secrets.toml
+*.log
